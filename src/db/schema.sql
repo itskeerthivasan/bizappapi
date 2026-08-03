@@ -1,8 +1,7 @@
 -- BizFlow Database Schema
 -- Run once: psql -U postgres -d bizflow -f schema.sql
 
--- ─── Extensions ──────────────────────────────────────────────────────────────
-CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+-- gen_random_uuid() is built into PostgreSQL core since v13 — no extension needed.
 
 -- ─── Tenants ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS tenants (
